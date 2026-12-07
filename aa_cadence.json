@@ -243,12 +243,24 @@
      "to": "2026-11-18"
     }
    ]
+  },
+  {
+   "month": "2026-12",
+   "n": 0,
+   "median": null,
+   "mean": null,
+   "roll3": 58.5,
+   "frontierEnd": 64.77,
+   "frontierDelta": 0.0,
+   "refreshCount": 0,
+   "refreshModels": [],
+   "events": []
   }
  ],
- "versionCount": 88,
+ "versionCount": 95,
  "dateRange": [
   "2025-08-05",
-  "2026-11-30"
+  "2026-12-05"
  ],
  "cadence": {
   "n": 12,
@@ -748,8 +760,8 @@
  "tenure": {
   "n": 23,
   "median": 30,
-  "mean": 50.7,
-  "p25": 13,
+  "mean": 51.3,
+  "p25": 15,
   "p75": 56,
   "min": 1,
   "max": 267
@@ -847,6 +859,14 @@
    "days": 27
   },
   {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 26,
+   "current": true
+  },
+  {
    "name": "Gemini 4 Carbon (High)",
    "creator": "Google",
    "from": "2026-10-28",
@@ -854,11 +874,11 @@
    "days": 21
   },
   {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
+   "name": "GPT-6.2 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-11-17",
    "to": null,
-   "days": 21,
+   "days": 18,
    "current": true
   },
   {
@@ -867,6 +887,14 @@
    "from": "2026-03-16",
    "to": "2026-04-02",
    "days": 17
+  },
+  {
+   "name": "Gemini 4 Neon (Xhigh)",
+   "creator": "Google",
+   "from": "2026-11-18",
+   "to": null,
+   "days": 17,
+   "current": true
   },
   {
    "name": "Command A+",
@@ -881,22 +909,6 @@
    "from": "2026-08-18",
    "to": "2026-09-01",
    "days": 14
-  },
-  {
-   "name": "GPT-6.2 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-11-17",
-   "to": null,
-   "days": 13,
-   "current": true
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "from": "2026-11-18",
-   "to": null,
-   "days": 12,
-   "current": true
   },
   {
    "name": "Grok 4.6 (Xhigh)",

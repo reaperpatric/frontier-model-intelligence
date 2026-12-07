@@ -17,23 +17,28 @@ Google,2026-11-18,61.5498,1.4231,Gemini 4 Neon (Xhigh),gemini-4-neon,False,True
 Meta,2026-08-10,6.3102,,Muse Glimmer (High),muse-glimmer,True,True
 Meta,2026-09-02,36.6172,30.307,Muse Spark 1.3 (Max),muse-spark-1-3,False,True
 Meta,2026-10-12,49.9257,13.3085,Muse Wonder Full (Max),muse-wonder-full,False,True
+MiniMax,2026-06-01,19.0484,,MiniMax-M3,minimax-m3,True,True
+MiniMax,2026-10-19,29.0595,10.0111,MiniMax-M3.1-Flash,minimax-m3-1-flash,True,True
+MiniMax,2026-12-03,46.6983,17.6388,MiniMax-M4,minimax-m4,False,True
 Kimi,2026-07-16,17.4192,,Kimi K3 (Low),kimi-k3-low,True,True
 Kimi,2026-10-23,46.5536,29.1344,Kimi K3.1 Pro,kimi-k3-1-pro,True,True
 Alibaba,2026-08-14,20.1069,,Qwen3.8 27B (Xhigh),qwen3-8-27b,True,True
 Alibaba,2026-08-26,28.474,8.3671,Qwen3.8-Flash-Next,qwen3-8-flash-next,True,True
 Alibaba,2026-09-02,33.6862,5.2122,Qwen3.8 Max (0902),qwen3-8-max,False,True
 Alibaba,2026-11-16,42.7904,9.1042,Qwen4 Max,qwen4-max,False,True
+Z AI,2026-08-18,31.5524,,GLM-5.3 (Max),glm-5-3,True,True
+Z AI,2026-12-02,41.6819,10.1295,GLM-5.4 (Max),glm-5-4,False,True
 StepFun,2026-09-18,28.5162,,Step 5 Preview,step-5-preview,True,True
 StepFun,2026-11-30,40.3986,11.8824,Step 5,step-5,False,True
 SpaceXAI,2026-08-12,31.0288,,Grok 4.6 (Xhigh),grok-4-6-xhigh,False,True
 SpaceXAI,2026-09-21,35.3663,4.3375,Grok 4.7 (Xhigh),grok-4-7,False,True
+InclusionAI,2026-10-22,29.6547,,Ling 3.1 Flash 1019,ling-3-1-flash,True,True
+InclusionAI,2026-12-05,32.6594,3.0047,Ling 3.2 Flash,ling-3-2-flash,False,True
 DeepSeek,2026-08-13,23.0633,,DeepSeek V4 Pro 0813 (Max),deepseek-v4-pro,True,True
 DeepSeek,2026-10-17,32.4042,9.3409,DeepSeek V4.1 Flash 1017 (Max),deepseek-v4-1-flash-1017,True,True
 Thinking Machines,2026-07-15,12.5287,,Inkling (Xhigh),inkling,True,True
 Thinking Machines,2026-07-30,12.9102,0.3815,Inkling Small,inkling-small,True,True
 Thinking Machines,2026-11-05,30.6792,17.769,Inkling 2 Small,inkling-2-small,True,True
-MiniMax,2026-06-01,19.0484,,MiniMax-M3,minimax-m3,True,True
-MiniMax,2026-10-19,29.0595,10.0111,MiniMax-M3.1-Flash,minimax-m3-1-flash,True,True
 Mistral,2026-03-16,4.2972,,Mistral Small 4 (Reasoning),mistral-small-4,True,True
 Mistral,2026-04-29,4.6451,0.3479,Mistral Medium 3.5,mistral-medium-3-5,True,True
 Mistral,2026-10-06,25.2354,20.5903,Mistral Large 4 Preview,mistral-large-4-preview,False,True
