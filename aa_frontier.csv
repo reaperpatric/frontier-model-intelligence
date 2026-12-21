@@ -1,11 +1,7 @@
 ﻿date,intelligenceIndex,deltaVsPrevStep,model,slug,creator,isOpenWeights,isReasoning
-2025-08-05,3.8198,,gpt-oss-120b (High),gpt-oss-120b,OpenAI,True,True
-2025-10-15,7.4303,3.6105,Claude 4.5 Haiku (Reasoning),claude-4-5-haiku-reasoning,Anthropic,False,True
-2026-06-01,19.0484,11.6181,MiniMax-M3,minimax-m3,MiniMax,True,True
-2026-07-09,32.2423,13.1939,GPT-5.6 Terra (Max),gpt-5-6-terra,OpenAI,False,True
-2026-07-24,44.1646,11.9223,Claude Opus 5 (Max),claude-opus-5,Anthropic,False,True
-2026-09-01,50.0408,5.8762,"Claude Fable 5.1 (Xhigh, Default Fallback)",claude-fable-5-1-xhigh,Anthropic,False,True
-2026-09-03,56.8539,6.8131,GPT-6 Astra (Max),gpt-6-astra,OpenAI,False,True
-2026-09-22,59.125,2.2711,"Claude Opus 5.5 (Max, Default Fallback)",claude-opus-5-5,Anthropic,False,True
-2026-10-28,60.1267,1.0017,Gemini 4 Carbon (High),gemini-4-carbon,Google,False,True
-2026-11-09,64.7656,4.6389,"Claude Fable 5.2 (Max, Default Fallback)",claude-fable-5-2,Anthropic,False,True
+2026-05-20,5.9083,,Command A+,command-a-plus,Cohere,True,True
+2026-08-10,6.0619,0.1536,Muse Glimmer (High),muse-glimmer,Meta,True,True
+2026-08-26,25.8964,19.8345,GLM-5.3-Flash (Max),glm-5-3-flash,Z.ai,True,True
+2026-09-21,34.0058,8.1094,Grok 4.7 (Xhigh),grok-4-7,SpaceXAI,False,True
+2026-09-22,55.1326,21.1268,"Claude Opus 5.5 (Max, Default Fallback)",claude-opus-5-5,Anthropic,False,True
+2026-11-09,61.621,6.4884,"Claude Fable 5.2 (Max, Default Fallback)",claude-fable-5-2,Anthropic,False,True
