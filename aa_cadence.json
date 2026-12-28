@@ -134,7 +134,7 @@
     {
      "name": "Grok 4.7 (Xhigh)",
      "creator": "SpaceXAI",
-     "intel": 34.01
+     "intel": 34.39
     },
     {
      "name": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -152,20 +152,21 @@
   },
   {
    "month": "2026-10",
-   "n": 2,
-   "median": 36.0,
-   "mean": 36.0,
-   "roll3": 9,
-   "frontierEnd": 55.13,
-   "frontierDelta": 0.0,
-   "refreshCount": 0,
-   "refreshModels": [],
-   "events": [
+   "n": 1,
+   "median": 63,
+   "mean": 63.0,
+   "roll3": 34.5,
+   "frontierEnd": 55.32,
+   "frontierDelta": 0.183,
+   "refreshCount": 1,
+   "refreshModels": [
     {
-     "creator": "Anthropic",
-     "gap": 9,
-     "to": "2026-10-07"
-    },
+     "name": "Gemini 4 Carbon (High)",
+     "creator": "Google",
+     "intel": 55.32
+    }
+   ],
+   "events": [
     {
      "creator": "Meta",
      "gap": 63,
@@ -176,23 +177,23 @@
   {
    "month": "2026-11",
    "n": 2,
-   "median": 27.0,
-   "mean": 27.0,
-   "roll3": 21,
-   "frontierEnd": 61.62,
-   "frontierDelta": 6.488,
+   "median": 31.5,
+   "mean": 31.5,
+   "roll3": 31.5,
+   "frontierEnd": 61.89,
+   "frontierDelta": 6.57,
    "refreshCount": 1,
    "refreshModels": [
     {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 61.62
+     "intel": 61.89
     }
    ],
    "events": [
     {
      "creator": "Anthropic",
-     "gap": 33,
+     "gap": 42,
      "to": "2026-11-09"
     },
     {
@@ -204,32 +205,43 @@
   },
   {
    "month": "2026-12",
-   "n": 1,
-   "median": 46,
-   "mean": 46.0,
-   "roll3": 33,
-   "frontierEnd": 61.62,
-   "frontierDelta": 0.0,
-   "refreshCount": 0,
-   "refreshModels": [],
+   "n": 2,
+   "median": 44.0,
+   "mean": 44.0,
+   "roll3": 42,
+   "frontierEnd": 65.23,
+   "frontierDelta": 3.344,
+   "refreshCount": 1,
+   "refreshModels": [
+    {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 65.23
+    }
+   ],
    "events": [
     {
      "creator": "OpenAI",
      "gap": 46,
      "to": "2026-12-11"
+    },
+    {
+     "creator": "Anthropic",
+     "gap": 42,
+     "to": "2026-12-21"
     }
    ]
   }
  ],
- "versionCount": 43,
+ "versionCount": 48,
  "dateRange": [
   "2026-05-20",
-  "2026-12-18"
+  "2026-12-25"
  ],
  "cadence": {
   "n": 7,
-  "median": 21,
-  "mean": 28.3,
+  "median": 42,
+  "mean": 34.3,
   "p25": 6,
   "p75": 46,
   "min": 6,
@@ -240,13 +252,13 @@
    "label": "≤1 个月",
    "lo": 0,
    "hi": 30,
-   "count": 4
+   "count": 3
   },
   {
    "label": "1–2 个月",
    "lo": 31,
    "hi": 60,
-   "count": 2
+   "count": 3
   },
   {
    "label": "2–3 个月",
@@ -275,19 +287,19 @@
  ],
  "seat": {
   "n": 13,
-  "median": 12,
-  "mean": 15.8,
-  "p25": 5,
+  "median": 14,
+  "mean": 16.5,
+  "p25": 6,
   "p75": 20,
   "min": 1,
   "max": 62
  },
  "leader": {
-  "n": 5,
+  "n": 7,
   "median": 26,
-  "mean": 34.6,
+  "mean": 30.7,
   "p25": 1,
-  "p75": 48,
+  "p75": 42,
   "min": 1,
   "max": 82
  },
@@ -295,8 +307,8 @@
   {
    "year": 2026,
    "n": 7,
-   "median": 21,
-   "mean": 28.3,
+   "median": 42,
+   "mean": 34.3,
    "p25": 6,
    "p75": 46,
    "min": 6,
@@ -307,16 +319,16 @@
   {
    "creator": "Anthropic",
    "n": 3,
-   "median": 9,
-   "mean": 16.0,
+   "median": 42,
+   "mean": 30.0,
    "min": 6,
-   "max": 33,
-   "lastDate": "2026-11-09",
-   "lastGap": 33,
+   "max": 42,
+   "lastDate": "2026-12-21",
+   "lastGap": 42,
    "gaps": [
     6,
-    9,
-    33
+    42,
+    42
    ]
   },
   {
@@ -408,12 +420,6 @@
    "gap": 6
   },
   {
-   "creator": "Anthropic",
-   "from": "2026-09-28",
-   "to": "2026-10-07",
-   "gap": 9
-  },
-  {
    "creator": "Meta",
    "from": "2026-08-10",
    "to": "2026-10-12",
@@ -421,9 +427,9 @@
   },
   {
    "creator": "Anthropic",
-   "from": "2026-10-07",
+   "from": "2026-09-28",
    "to": "2026-11-09",
-   "gap": 33
+   "gap": 42
   },
   {
    "creator": "Google",
@@ -436,6 +442,12 @@
    "from": "2026-10-26",
    "to": "2026-12-11",
    "gap": 46
+  },
+  {
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": "2026-12-21",
+   "gap": 42
   }
  ],
  "changelog": [
@@ -479,7 +491,7 @@
    "date": "2026-09-21",
    "entered": "Grok 4.7 (Xhigh)",
    "enteredCreator": "SpaceXAI",
-   "enteredIntel": 34.0058,
+   "enteredIntel": 34.3926,
    "exited": "Command A+、Muse Glimmer (High)",
    "exitedCreator": "Cohere、Meta",
    "gapDays": 26
@@ -497,34 +509,25 @@
    "date": "2026-09-28",
    "entered": "Claude Sonnet 5.5 (Max, Default Fallback)",
    "enteredCreator": "Anthropic",
-   "enteredIntel": 51.958,
+   "enteredIntel": 52.2018,
    "exited": "MiMo-V2.6-Pro",
    "exitedCreator": "Xiaomi",
    "gapDays": 6
-  },
-  {
-   "date": "2026-10-07",
-   "entered": "Claude Haiku 5.5 (Max)",
-   "enteredCreator": "Anthropic",
-   "enteredIntel": 34.0514,
-   "exited": "Grok 4.7 (Xhigh)",
-   "exitedCreator": "SpaceXAI",
-   "gapDays": 9
   },
   {
    "date": "2026-10-12",
    "entered": "Muse Wonder Full (Max)",
    "enteredCreator": "Meta",
    "enteredIntel": 46.4893,
-   "exited": "Claude Haiku 5.5 (Max)",
-   "exitedCreator": "Anthropic",
-   "gapDays": 5
+   "exited": "Grok 4.7 (Xhigh)",
+   "exitedCreator": "SpaceXAI",
+   "gapDays": 14
   },
   {
    "date": "2026-10-26",
    "entered": "GPT-6.1 Terra (Max)",
    "enteredCreator": "OpenAI",
-   "enteredIntel": 46.9859,
+   "enteredIntel": 47.0573,
    "exited": "Muse Wonder Full (Max)",
    "exitedCreator": "Meta",
    "gapDays": 14
@@ -533,7 +536,7 @@
    "date": "2026-10-28",
    "entered": "Gemini 4 Carbon (High)",
    "enteredCreator": "Google",
-   "enteredIntel": 55.1225,
+   "enteredIntel": 55.3159,
    "exited": "GPT-6.1 Terra (Max)",
    "exitedCreator": "OpenAI",
    "gapDays": 2
@@ -542,7 +545,7 @@
    "date": "2026-11-09",
    "entered": "Claude Fable 5.2 (Max, Default Fallback)",
    "enteredCreator": "Anthropic",
-   "enteredIntel": 61.621,
+   "enteredIntel": 61.8858,
    "exited": "Claude Sonnet 5.5 (Max, Default Fallback)",
    "exitedCreator": "Anthropic",
    "gapDays": 12
@@ -551,9 +554,9 @@
    "date": "2026-11-18",
    "entered": "Gemini 4 Neon (Xhigh)",
    "enteredCreator": "Google",
-   "enteredIntel": 59.1047,
-   "exited": "Gemini 4 Carbon (High)",
-   "exitedCreator": "Google",
+   "enteredIntel": 59.3904,
+   "exited": "Claude Opus 5.5 (Max, Default Fallback)",
+   "exitedCreator": "Anthropic",
    "gapDays": 9
   },
   {
@@ -561,34 +564,43 @@
    "entered": "GPT-6.3 Astra (Max)",
    "enteredCreator": "OpenAI",
    "enteredIntel": 61.4583,
-   "exited": "Claude Opus 5.5 (Max, Default Fallback)",
-   "exitedCreator": "Anthropic",
+   "exited": "Gemini 4 Carbon (High)",
+   "exitedCreator": "Google",
    "gapDays": 23
+  },
+  {
+   "date": "2026-12-21",
+   "entered": "Claude Opus 5.6 (Max, Default Fallback)",
+   "enteredCreator": "Anthropic",
+   "enteredIntel": 65.2297,
+   "exited": "Gemini 4 Neon (Xhigh)",
+   "exitedCreator": "Google",
+   "gapDays": 10
   }
  ],
  "finalTop": [
   {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 65.2297
+  },
+  {
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 61.621
+   "intel": 61.8858
   },
   {
    "name": "GPT-6.3 Astra (Max)",
    "creator": "OpenAI",
    "intel": 61.4583
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "intel": 59.1047
   }
  ],
  "tenure": {
   "n": 15,
-  "median": 27,
-  "mean": 35.6,
+  "median": 33,
+  "mean": 37.0,
   "p25": 7,
-  "p75": 42,
+  "p75": 46,
   "min": 2,
   "max": 124
  },
@@ -601,18 +613,33 @@
    "days": 124
   },
   {
-   "name": "Claude Opus 5.5 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-09-22",
-   "to": "2026-12-11",
-   "days": 80
-  },
-  {
    "name": "North Mini Code",
    "creator": "Cohere",
    "from": "2026-06-09",
    "to": "2026-08-26",
    "days": 78
+  },
+  {
+   "name": "Claude Opus 5.5 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-09-22",
+   "to": "2026-11-18",
+   "days": 57
+  },
+  {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 46,
+   "current": true
+  },
+  {
+   "name": "Gemini 4 Carbon (High)",
+   "creator": "Google",
+   "from": "2026-10-28",
+   "to": "2026-12-11",
+   "days": 44
   },
   {
    "name": "Muse Glimmer (High)",
@@ -629,20 +656,11 @@
    "days": 42
   },
   {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
-   "to": null,
-   "days": 39,
-   "current": true
-  },
-  {
    "name": "Gemini 4 Neon (Xhigh)",
    "creator": "Google",
    "from": "2026-11-18",
-   "to": null,
-   "days": 30,
-   "current": true
+   "to": "2026-12-21",
+   "days": 33
   },
   {
    "name": "GLM-5.3-Flash (Max)",
@@ -652,18 +670,11 @@
    "days": 27
   },
   {
-   "name": "Gemini 4 Carbon (High)",
-   "creator": "Google",
-   "from": "2026-10-28",
-   "to": "2026-11-18",
-   "days": 21
-  },
-  {
    "name": "Grok 4.7 (Xhigh)",
    "creator": "SpaceXAI",
    "from": "2026-09-21",
-   "to": "2026-10-07",
-   "days": 16
+   "to": "2026-10-12",
+   "days": 21
   },
   {
    "name": "Muse Wonder Full (Max)",
@@ -673,6 +684,14 @@
    "days": 14
   },
   {
+   "name": "GPT-6.3 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-12-11",
+   "to": null,
+   "days": 14,
+   "current": true
+  },
+  {
    "name": "MiMo-V2.6-Pro",
    "creator": "Xiaomi",
    "from": "2026-09-21",
@@ -680,19 +699,12 @@
    "days": 7
   },
   {
-   "name": "GPT-6.3 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-12-11",
-   "to": null,
-   "days": 7,
-   "current": true
-  },
-  {
-   "name": "Claude Haiku 5.5 (Max)",
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "from": "2026-10-07",
-   "to": "2026-10-12",
-   "days": 5
+   "from": "2026-12-21",
+   "to": null,
+   "days": 4,
+   "current": true
   },
   {
    "name": "GPT-6.1 Terra (Max)",
@@ -774,12 +786,12 @@
     {
      "name": "Grok 4.7 (Xhigh)",
      "creator": "SpaceXAI",
-     "intel": 34.0058
+     "intel": 34.3926
     },
     {
      "name": "MiMo-V2.6-Pro",
      "creator": "Xiaomi",
-     "intel": 27.4264
+     "intel": 27.4769
     },
     {
      "name": "GLM-5.3-Flash (Max)",
@@ -799,12 +811,12 @@
     {
      "name": "Grok 4.7 (Xhigh)",
      "creator": "SpaceXAI",
-     "intel": 34.0058
+     "intel": 34.3926
     },
     {
      "name": "MiMo-V2.6-Pro",
      "creator": "Xiaomi",
-     "intel": 27.4264
+     "intel": 27.4769
     }
    ]
   },
@@ -819,32 +831,12 @@
     {
      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 51.958
+     "intel": 52.2018
     },
     {
      "name": "Grok 4.7 (Xhigh)",
      "creator": "SpaceXAI",
-     "intel": 34.0058
-    }
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "top": [
-    {
-     "name": "Claude Opus 5.5 (Max, Default Fallback)",
-     "creator": "Anthropic",
-     "intel": 55.1326
-    },
-    {
-     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-     "creator": "Anthropic",
-     "intel": 51.958
-    },
-    {
-     "name": "Claude Haiku 5.5 (Max)",
-     "creator": "Anthropic",
-     "intel": 34.0514
+     "intel": 34.3926
     }
    ]
   },
@@ -859,7 +851,7 @@
     {
      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 51.958
+     "intel": 52.2018
     },
     {
      "name": "Muse Wonder Full (Max)",
@@ -879,12 +871,12 @@
     {
      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 51.958
+     "intel": 52.2018
     },
     {
      "name": "GPT-6.1 Terra (Max)",
      "creator": "OpenAI",
-     "intel": 46.9859
+     "intel": 47.0573
     }
    ]
   },
@@ -892,19 +884,19 @@
    "date": "2026-10-28",
    "top": [
     {
+     "name": "Gemini 4 Carbon (High)",
+     "creator": "Google",
+     "intel": 55.3159
+    },
+    {
      "name": "Claude Opus 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
      "intel": 55.1326
     },
     {
-     "name": "Gemini 4 Carbon (High)",
-     "creator": "Google",
-     "intel": 55.1225
-    },
-    {
      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 51.958
+     "intel": 52.2018
     }
    ]
   },
@@ -914,17 +906,17 @@
     {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 61.621
+     "intel": 61.8858
+    },
+    {
+     "name": "Gemini 4 Carbon (High)",
+     "creator": "Google",
+     "intel": 55.3159
     },
     {
      "name": "Claude Opus 5.5 (Max, Default Fallback)",
      "creator": "Anthropic",
      "intel": 55.1326
-    },
-    {
-     "name": "Gemini 4 Carbon (High)",
-     "creator": "Google",
-     "intel": 55.1225
     }
    ]
   },
@@ -934,17 +926,17 @@
     {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 61.621
+     "intel": 61.8858
     },
     {
      "name": "Gemini 4 Neon (Xhigh)",
      "creator": "Google",
-     "intel": 59.1047
+     "intel": 59.3904
     },
     {
-     "name": "Claude Opus 5.5 (Max, Default Fallback)",
-     "creator": "Anthropic",
-     "intel": 55.1326
+     "name": "Gemini 4 Carbon (High)",
+     "creator": "Google",
+     "intel": 55.3159
     }
    ]
   },
@@ -954,7 +946,7 @@
     {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "creator": "Anthropic",
-     "intel": 61.621
+     "intel": 61.8858
     },
     {
      "name": "GPT-6.3 Astra (Max)",
@@ -964,7 +956,27 @@
     {
      "name": "Gemini 4 Neon (Xhigh)",
      "creator": "Google",
-     "intel": 59.1047
+     "intel": 59.3904
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "top": [
+    {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 65.2297
+    },
+    {
+     "name": "Claude Fable 5.2 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 61.8858
+    },
+    {
+     "name": "GPT-6.3 Astra (Max)",
+     "creator": "OpenAI",
+     "intel": 61.4583
     }
    ]
   }
@@ -990,8 +1002,8 @@
    "SpaceXAI": [],
    "Anthropic": [
     6,
-    9,
-    33
+    42,
+    42
    ],
    "OpenAI": [
     46
@@ -1007,20 +1019,22 @@
    26,
    1,
    6,
-   9,
-   5,
+   14,
    14,
    2,
    12,
    9,
-   23
+   23,
+   10
   ],
   "leaderGaps": [
    82,
    16,
    26,
    1,
-   48
+   36,
+   12,
+   42
   ]
  }
 }
